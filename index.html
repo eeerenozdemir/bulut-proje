@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulut Bilişim Nedir?</title>
+<style>
+  body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#0f172a;color:#e2e8f0;line-height:1.6}
+  header{padding:56px 20px;text-align:center;background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff}
+  h1{margin:0;font-size:2.2rem}
+  main{max-width:760px;margin:0 auto;padding:24px 16px}
+  section{background:#1e293b;border-radius:14px;padding:20px;margin-bottom:18px}
+  h2{margin-top:0;color:#93c5fd}
+  button{background:#2563eb;color:#fff;border:0;border-radius:8px;padding:12px 16px;margin:4px;font-size:1rem;cursor:pointer}
+  #cevap{font-weight:bold;min-height:1.6em}
+  footer{text-align:center;padding:24px;color:#94a3b8}
+</style>
+</head>
+<body>
+<header>
+  <h1>☁️ Bulut Bilişim Nedir?</h1>
+  <p>Bilgisayarın gücünü internetten kullanmak</p>
+</header>
+<main>
+  <section>
+    <h2>Kısaca</h2>
+    <p>Dosyaları ve programları yalnızca kendi bilgisayarında tutmak yerine, internet üzerinden başka şirketlerin sunucularını kullanmaktır.</p>
+  </section>
+  <section>
+    <h2>Üç hizmet modeli</h2>
+    <p><b>IaaS:</b> Sanal makine ve depolama kiralarsın.</p>
+    <p><b>PaaS:</b> Uygulamanı yayınlayacağın hazır ortamı kullanırsın. Bu site GitHub Pages üzerinde yayınlanıyor.</p>
+    <p><b>SaaS:</b> Hazır yazılımı tarayıcıdan kullanırsın.</p>
+  </section>
+  <section>
+    <h2>Avantaj ve dezavantaj</h2>
+    <p>✅ Her yerden erişim, kolay büyütme, bakımı sağlayıcının yapması</p>
+    <p>⚠️ İnternet ihtiyacı, sağlayıcıya bağımlılık, güvenliğe dikkat gereği</p>
+  </section>
+  <section>
+    <h2>Mini soru: Google Dokümanlar hangisi?</h2>
+    <button onclick="sec(false)">IaaS</button>
+    <button onclick="sec(false)">PaaS</button>
+    <button onclick="sec(true)">SaaS</button>
+    <p id="cevap" aria-live="polite"></p>
+  </section>
+</main>
+<footer>Hazırlayan: Eren Özdemir · Kırşehir Ahi Evran Üniversitesi · Bulut Bilişim dersi</footer>
+<script>
+  function sec(dogru){
+    document.getElementById('cevap').textContent = dogru ? '🎉 Doğru! Hazır yazılım olduğu için SaaS.' : '❌ Tekrar dene.';
+  }
+</script>
+</body>
+</html>
